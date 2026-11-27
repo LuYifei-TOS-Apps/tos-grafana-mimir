@@ -2,7 +2,7 @@
 
 Grafana Mimir 接收 Prometheus 远程写入的时序指标，并通过 PromQL 提供查询。此包使用 Grafana Mimir 3.2.6 官方镜像，支持 x86_64 和 aarch64 TNAS。[Mimir 文档](https://grafana.com/docs/mimir/latest/)
 
-首次启动时，Compose 的 `init` 容器准备配置文件和数据目录，成功后以状态码 0 退出。服务是否可用以 `mimir` 主容器及其 `/ready` 端点为准。
+TOS 安装时准备应用数据目录。首次启动时，Compose 的 `init` 容器以 UID 10001 生成配置文件，完成后以状态码 0 退出。服务状态以 `mimir` 主容器及其 `/ready` 端点为准。
 
 ## 首次连接
 

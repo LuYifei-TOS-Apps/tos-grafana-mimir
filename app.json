@@ -1,7 +1,7 @@
 {
   "id": "grafana-mimir",
-  "recipe": "grafana-mimir-v1",
-  "version": "3.2.6.1",
+  "recipe": "grafana-mimir-v2",
+  "version": "3.2.6.2",
   "publisher": "Lu Yifei",
   "help": "https://github.com/LuYifei-TOS-Apps/tos-grafana-mimir#readme",
   "official": "https://github.com/grafana/mimir",
@@ -18,21 +18,21 @@
       "auth": "Grafana Labs",
       "descript": "Store and query Prometheus metrics on your NAS with remote write and PromQL.",
       "important": "Use port 9009 on a trusted network. This package runs a single node with local storage.",
-      "release_note": "Initial TOS release for Grafana Mimir 3.2.6."
+      "release_note": "Run first-start initialization and the application as non-root users."
     },
     "zh-cn": {
       "name": "Grafana Mimir",
       "auth": "Grafana Labs",
       "descript": "在 NAS 上接收和保存 Prometheus 指标，并用 PromQL 查询。",
       "important": "请在可信网络内访问 9009 端口。安装包采用单实例和本地存储。",
-      "release_note": "首次发布 Grafana Mimir 3.2.6 的 TOS 安装包。"
+      "release_note": "首次初始化和应用服务均以非 root 用户运行。"
     },
     "zh-hk": {
       "name": "Grafana Mimir",
       "auth": "Grafana Labs",
       "descript": "在 NAS 上接收和儲存 Prometheus 指標，並透過 PromQL 查詢。",
       "important": "請在受信任的網絡內存取連接埠 9009。安裝套件採用單一執行個體和本機儲存。",
-      "release_note": "首次發佈 Grafana Mimir 3.2.6 的 TOS 安裝套件。"
+      "release_note": "首次初始化和應用服務均以非 root 使用者執行。"
     }
   }
 }
